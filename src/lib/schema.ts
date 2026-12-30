@@ -20,14 +20,7 @@ export function person(lang: Lang) {
     email: `mailto:${EMAIL}`,
     jobTitle: lang === 'en' ? 'Founder and CTO, Dateno' : 'Основатель и технический директор Dateno',
     description: s.about.bio,
-    worksFor: [
-      {'@type': 'Organization', name: 'Dateno', url: 'https://dateno.io/'},
-      {
-        '@type': 'NGO',
-        name: lang === 'en' ? 'Infoculture' : 'АНО «Информационная культура»',
-        url: 'https://infoculture.ru/',
-      },
-    ],
+    worksFor: {'@type': 'Organization', name: 'Dateno', url: 'https://dateno.io/'},
     knowsAbout: s.about.expertise,
     sameAs: profiles.map((p) => p.url),
   };

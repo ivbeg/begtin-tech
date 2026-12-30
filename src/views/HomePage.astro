@@ -16,7 +16,7 @@ const {lang} = Astro.props;
 const s = t(lang);
 const books = (await getCollection('books')).sort((a, b) => a.data.order - b.data.order);
 // The home page shows the current roles; the rest is on /projects/.
-const featured = ['dateno', 'dataportals-registry', 'infoculture', 'opendata-am', 'ruarxive', 'spending-gov'];
+const featured = ['dateno', 'dataportals-registry', 'opendata-am', 'dataarmenia', 'ruarxive', 'spending-gov'];
 const projects = (await getCollection('projects', (p) => featured.includes(p.id))).sort(
   (a, b) => featured.indexOf(a.id) - featured.indexOf(b.id),
 );

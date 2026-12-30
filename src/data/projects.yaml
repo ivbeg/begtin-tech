@@ -16,10 +16,10 @@
     en: >-
       A search engine for datasets. It learns each catalog's platform and API addresses from the
       registry of data catalogs and collects dataset descriptions through them: 22 million
-      datasets from 5,236 sources as of October 2026.
+      datasets from 5,236 sources as of December 2026.
     ru: >-
       Поисковик по наборам данных. Он узнаёт из реестра каталогов платформу каталога и адреса его
-      API и по ним собирает описания наборов: 22 миллиона наборов из 5 236 источников на октябрь
+      API и по ним собирает описания наборов: 22 миллиона наборов из 5 236 источников на декабрь
       2026 года.
 
 - id: dataportals-registry
@@ -33,14 +33,30 @@
   summary:
     en: >-
       An open registry of data catalogs of the whole world, started as Common Data Index:
-      43,614 catalogs and 790 platforms in release 1.27.0 of October 2026.
+      43,606 catalogs and 790 platforms in release 1.28.0 of December 2026.
     ru: >-
-      Открытый реестр каталогов данных всего мира, начатый как Common Data Index: 43 614 каталогов
-      и 790 платформ в выпуске 1.27.0 от октября 2026 года.
+      Открытый реестр каталогов данных всего мира, начатый как Common Data Index: 43 606 каталогов
+      и 790 платформ в выпуске 1.28.0 от декабря 2026 года.
+
+- id: dataarmenia
+  group: discovery
+  order: 3
+  name: {en: Data Armenia, ru: Армения в цифрах}
+  years: 2026–
+  url: https://dataarmenia.am/
+  summary:
+    en: >-
+      A portal of official Armenian statistics by Open Data Armenia: economy, population, trade,
+      health, environment, public finances and profiles of the regions, in Armenian, English and
+      Russian. 825 tables as of December 2026.
+    ru: >-
+      Портал официальной статистики Армении, проект «Открытых данных Армении»: экономика,
+      население, торговля, здоровье, окружающая среда, государственные финансы и профили марзов
+      на армянском, английском и русском. 825 таблиц на декабрь 2026 года.
 
 - id: datacatalogs-ru
   group: discovery
-  order: 3
+  order: 4
   name: {en: datacatalogs.ru, ru: datacatalogs.ru}
   years: 2021–
   url: https://datacatalogs.ru/
@@ -54,7 +70,7 @@
   group: organizations
   order: 1
   name: {en: Infoculture, ru: Инфокультура}
-  role: {en: Founder and director, ru: Основатель и директор}
+  role: {en: Founder, ru: Основатель}
   years: 2012–
   url: https://infoculture.ru/
   repo: https://github.com/infoculture
@@ -73,16 +89,18 @@
   group: organizations
   order: 2
   name: {en: Open Data Armenia, ru: Открытые данные Армении}
-  role: {en: Co-founder and project leader, ru: Сооснователь и руководитель проекта}
-  years: 2023–
+  role: {en: Founder and project leader, ru: Основатель и руководитель проекта}
+  years: 2022–
   url: https://opendata.am/
   summary:
     en: >-
-      A community initiative that collects and publishes open data about Armenia and promotes
-      open data in Armenia and in the global Armenian community.
+      An Armenian NGO founded in 2022. Collects and publishes open data about Armenia, runs the
+      Data Armenia portal, promotes open data in Armenia and in the global Armenian community and
+      represents the Open Knowledge Network in the country.
     ru: >-
-      Общественная инициатива, которая собирает и публикует открытые данные об Армении и
-      продвигает открытые данные в Армении и в армянском сообществе по всему миру.
+      Армянская НКО, основана в 2022 году. Собирает и публикует открытые данные об Армении, ведёт
+      портал «Армения в цифрах», продвигает открытые данные в Армении и в армянском сообществе по
+      всему миру и представляет в стране сеть Open Knowledge Network.
 
 - id: apicrafter
   group: organizations
@@ -90,14 +108,13 @@
   name: {en: APICrafter, ru: APICrafter}
   role: {en: Founder and CEO, ru: Основатель и генеральный директор}
   years: 2018–
-  url: https://apicrafter.ru/
   repo: https://github.com/apicrafter
   summary:
     en: >-
-      A data technology company focused on open-source software: data APIs and tools for
+      An Armenian data technology company focused on open-source software: data APIs and tools for
       understanding data, including metacrafter, which detects what table columns contain.
     ru: >-
-      Компания по технологиям работы с данными с упором на открытый код: API к данным и
+      Армянская компания по технологиям работы с данными с упором на открытый код: API к данным и
       инструменты для их разбора, в том числе metacrafter, который определяет, что лежит в
       колонках таблиц.
 
