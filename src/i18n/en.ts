@@ -21,7 +21,7 @@ export const en = {
     tagline: 'Open data, data engineering and digital preservation',
     lead: [
       'I build services that help people find and use public data, and I write about how governments and science publish it.',
-      'I am the founder and CTO of <a href="https://dateno.io/">Dateno</a>, a search engine for datasets, the founder and director of the <a href="https://infoculture.ru/">Infoculture</a> NGO, and a co-founder of <a href="https://opendata.am/">Open Data Armenia</a>.',
+      'I am the founder and CTO of <a href="https://dateno.io/">Dateno</a>, a search engine for datasets, and the founder of <a href="https://opendata.am/">Open Data Armenia</a>, an Armenian NGO that runs the <a href="https://dataarmenia.am/en">Data Armenia</a> statistics portal. I also founded the <a href="https://infoculture.ru/">Infoculture</a> NGO in Russia.',
     ],
     portraitAlt: 'Ivan Begtin, portrait',
     booksHeading: 'Books',
@@ -39,9 +39,9 @@ export const en = {
     heading: 'In numbers',
     since: {value: '2009', label: 'the year I started working on open data and open government'},
     dateno: {value: '22M', label: 'datasets from 5,236 sources indexed by Dateno'},
-    registry: {value: '43,614', label: 'data catalogs described in the open registry'},
+    registry: {value: '43,606', label: 'data catalogs described in the open registry'},
     telegram: {value: '9.1K', label: 'subscribers of the Telegram channel'},
-    asOf: 'As of October 2026.',
+    asOf: 'As of December 2026.',
   },
 
   about: {
@@ -78,7 +78,7 @@ export const en = {
     timelineHeading: 'Career',
     bioHeading: 'Short bio',
     bioNote: 'For event organizers and publishers. Free to copy.',
-    bio: 'Ivan Begtin is the founder and CTO of Dateno, a search engine for datasets, the founder and director of the Infoculture NGO (Informational Culture) and a co-founder of Open Data Armenia. He has worked on open data and government transparency since 2009. In 2019–2021 he led the open data project area at the Accounts Chamber of Russia, where his team built the public spending portal spending.gov.ru. He maintains an open registry of more than 40,000 data catalogs worldwide, writes open-source tools for data engineering and digital preservation, and is the author of books on data catalogs and data inventory.',
+    bio: 'Ivan Begtin is the founder and CTO of Dateno, a search engine for datasets, and the founder of Open Data Armenia, an Armenian NGO that runs the Data Armenia statistics portal (dataarmenia.am) and represents the Open Knowledge Network in Armenia. He also founded the Infoculture NGO (Informational Culture) in Russia. He has worked on open data and government transparency since 2009. In 2019–2021 he led the open data project area at the Accounts Chamber of Russia, where his team built the public spending portal spending.gov.ru. He maintains an open registry of more than 40,000 data catalogs worldwide, writes open-source tools for data engineering and digital preservation, and is the author of books on data catalogs and data inventory.',
     profilesHeading: 'Elsewhere',
   },
 

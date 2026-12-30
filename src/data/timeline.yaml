@@ -1,5 +1,6 @@
 # Career on /about/, newest first (`order` ascending).
 # Sources: LinkedIn profile (October 2026) and the "About the author" chapter of the Data Catalogs book.
+# Armenia (December 2026): opendata.am, okfn.org/en/armenia/. No current positions in Russia: do not restore them from the older sources.
 
 - id: dateno
   order: 1
@@ -16,16 +17,16 @@
 
 - id: opendata-am
   order: 2
-  years: 2023–
+  years: 2022–
   title:
-    en: Co-founder and project leader
-    ru: Сооснователь и руководитель проекта
+    en: Founder and project leader
+    ru: Основатель и руководитель проекта
   org:
     en: Open Data Armenia
     ru: Открытые данные Армении
   summary:
-    en: Promoting open data in Armenia and in the global Armenian community.
-    ru: Продвижение открытых данных в Армении и в армянском сообществе по всему миру.
+    en: An Armenian NGO that promotes open data in Armenia and in the global Armenian community and runs the Data Armenia portal (dataarmenia.am).
+    ru: Армянская НКО, которая продвигает открытые данные в Армении и в армянском сообществе по всему миру и ведёт портал «Армения в цифрах» (dataarmenia.am).
 
 - id: registry
   order: 3
@@ -70,18 +71,8 @@
     en: APICrafter
     ru: APICrafter
   summary:
-    en: A data technology company focused on open-source software.
-    ru: Компания по технологиям работы с данными с упором на открытый код.
-
-- id: ruarxive
-  order: 7
-  years: 2017–
-  title:
-    en: Project lead
-    ru: Руководитель проекта
-  org:
-    en: National Digital Archive (Infoculture)
-    ru: Национальный цифровой архив (Инфокультура)
+    en: An Armenian data technology company focused on open-source software.
+    ru: Армянская компания по технологиям работы с данными с упором на открытый код.
 
 - id: opendata-council
   order: 8
@@ -100,21 +91,21 @@
   order: 9
   years: 2013–
   title:
-    en: Ambassador
-    ru: Амбассадор
+    en: Representative in Armenia, earlier ambassador in Russia
+    ru: Представитель в Армении, ранее амбассадор в России
   org:
-    en: Open Knowledge Foundation Russia
-    ru: Open Knowledge Foundation Russia
+    en: Open Knowledge Network (OKFN)
+    ru: Open Knowledge Network (OKFN)
   summary:
-    en: A network of open data activists.
-    ru: Сеть активистов открытых данных.
+    en: A network of open data activists. Open Data Armenia represents it in Armenia.
+    ru: Сеть активистов открытых данных. В Армении её представляет НКО «Открытые данные Армении».
 
 - id: infoculture
   order: 10
-  years: 2012–
+  years: 2012
   title:
-    en: Founder and director
-    ru: Основатель и директор
+    en: Founder
+    ru: Основатель
   org:
     en: Infoculture NGO
     ru: АНО «Информационная культура»
